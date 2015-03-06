@@ -1,2 +1,2 @@
 # Welcome to the panui wiki!
-write your first application 
+[getting started](https://github.com/JeyRunner/panui/wiki/Basic_setup)
