@@ -6,7 +6,7 @@
 5. call ui->framerender->start()
 6. ready!
 
-```
+```C++
 int main(int argc, char** argv) 
 {
    // init UI
@@ -43,6 +43,7 @@ int main(int argc, char** argv)
    ui->frameRenderer->start();
 
    // do not close programm
-   while (true) {}
+   while (true) 
+   { sleep(1000); }
 }
 ```
