@@ -13,9 +13,8 @@ int main(int argc, char** argv)
    UI::init();
 
 
-   // create headline style rule, add it to style
+   // create headline style rule
    StyleRule *headline = new StyleRule("#headline");
-   Style::add(headline);
 
    // larger text with red color
    headline->textSize->set(19);
