@@ -14,11 +14,11 @@ int main(int argc, char** argv)
 
 
    // create headline style rule
-   StyleRule *headline = new StyleRule("#headline");
+   StyleRule headline("#headline");
 
    // larger text with red color
-   headline->textSize->set(19);
-   headline->textColor->set("FF0000");
+   headline.textSize(19);
+   headline.textColor("FF0000");
 
 
    // create ui (window width: 600 height: 800)
